@@ -1,0 +1,8 @@
+CMakeC*
+CmakeF*
+Make*
+*.cmake
+
+lib/**
+test_checks
+main_test
